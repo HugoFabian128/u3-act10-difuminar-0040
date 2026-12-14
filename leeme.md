@@ -1,7 +1,7 @@
 ## IMAGEN ORIGINAL
 ![alt text](image.png)
 ## 1. DESENFOQUE GAUSSIANO
-![alt text](image-1.png)
+1_desenfoque_gaussiano.jpg
 ## 2. CONVOLUCIÓN PERSONALIZADA
 ![alt text](image-2.png)
 ## 3. DESENFOQUE DE CAJA
