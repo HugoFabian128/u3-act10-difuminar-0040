@@ -4,7 +4,8 @@
 ## IMAGEN ORIGINAL
 ![alt text](image.png)
 ## 1. DESENFOQUE GAUSSIANO
-![alt text](image-1.png)
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/2f73a98d-5c50-4a8b-a8b4-51b0062c075a" />
+
 ## 2. CONVOLUCIÓN PERSONALIZADA
 ![alt text](image-2.png)
 ## 3. DESENFOQUE DE CAJA
