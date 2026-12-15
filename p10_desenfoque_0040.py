@@ -2,7 +2,7 @@
 # Práctica 10: Filtros Espaciales y Desenfoque en OpenCV
 # Alumno: Hugo Fabian | No. Control: 0040
 # ==============================================================================
-
+# Alumno: Hugo Fabian | No. Control: 0040
 # 0. IMPORTACIÓN DE LIBRERÍAS
 import cv2          # Importa OpenCV para aplicar filtros de procesamiento de imágenes.
 import numpy as np  # Importa NumPy para construir el kernel (matriz) de convolución.
@@ -78,3 +78,4 @@ cv2.waitKey(0)
 # ==============================================================================
 cv2.destroyAllWindows()
 print("\n¡Práctica completada! Revisa las 4 imágenes generadas en tu carpeta.")
+print("Hugo Fabian NC 0040")
